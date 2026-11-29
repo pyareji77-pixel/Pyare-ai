@@ -47,6 +47,37 @@ button{
 }
 footer{text-align:center;color:#71819c;margin:30px 0}
 .small{font-size:13px;color:#aab6cc}
+ 
+/* PYARE AI NEON DASHBOARD */
+.quick-grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:12px;
+}
+
+.quick-grid h3{
+ grid-column:1/-1;
+ text-align:center;
+}
+
+.quick-grid button{
+ min-height:85px;
+ border-radius:20px;
+ background:linear-gradient(145deg,#101d59,#080d29);
+ border:2px solid #00baff;
+ box-shadow:0 0 12px #007bff, inset 0 0 12px #3921a8;
+ font-size:15px;
+}
+
+.quick-grid button:nth-of-type(even){
+ border-color:#e000ff;
+ box-shadow:0 0 12px #d000ff;
+}
+
+@media(max-width:360px){
+ .quick-grid{grid-template-columns:1fr}
+}
+
 </style>
 </head>
 
